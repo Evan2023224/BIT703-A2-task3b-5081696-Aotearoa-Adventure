@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product detail | Aotearoa Adventure Gear</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/custom-style.css">
+</head>
+
+<body id="top">
+  <!-- Header and main navigation -->
+  <header class="border-bottom">
+    <nav class="navbar navbar-expand-md container">
+      <a class="navbar-brand" href="index.html"><img class="logo" src="images/logo.png"
+          alt="Aotearoa Adventure Gear"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+
+        <ul class="navbar-nav ms-auto me-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#help">Help</a></li>
+        </ul>
+        <a class="btn btn-pine" href="cart.html"><i class="bi bi-cart-fill"></i> Your Cart</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="row g-0 border-bottom">
+      <div class="col-md-6 mist p-5"><img id="prodImg" src="images/trail-backpack.jpg" class="img-fluid w-100"
+          alt="Trail Backpack"></div>
+      <div class="col-md-6 p-4 p-lg-5">
+        <h1 id="prodTitle">Trail Backpack</h1><span class="stars" aria-label="3 out of 5 stars">★★★☆☆</span> <span
+          id="prodReviews">2 reviews</span>
+        <hr>
+        <form id="addForm" data-validate novalidate>
+          <div class="row">
+            <p class="col fs-2" id="prodPrice">$300</p>
+            <div class="col"><select id="prodModel" class="form-select" required aria-label="Select model">
+                <option value="">Select Model</option>
+                <option>45 L</option>
+                <option>65 L</option>
+              </select>
+              <div class="invalid-feedback">Choose a model.</div>
+            </div>
+          </div>
+          <hr>
+          <p id="prodDesc">A hard-wearing pack for multi-day tramps.</p><button class="btn btn-pine">Add To
+            Cart</button>
+          <p id="addMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+    <section class="container">
+      <h2 class="text-center">Similar Products</h2>
+      <div class="row g-3" id="similarList">
+        <div class="col-lg-4"><a class="text-reset text-decoration-none d-flex gap-3 align-items-center"
+            href="product.html?id=p2"><img src="images/alpine-tent.jpg" class="thumb border" alt="Alpine Tent">
+            <p class="mb-0">Alpine Tent<br><span class="stars" aria-label="3 out of 5 stars">★★★☆☆</span><br>$300</p>
+          </a></div>
+        <div class="col-lg-4"><a class="text-reset text-decoration-none d-flex gap-3 align-items-center"
+            href="product.html?id=p3"><img src="images/hiking-boots.jpg" class="thumb border" alt="Hiking Boots">
+            <p class="mb-0">Hiking Boots<br><span class="stars" aria-label="3 out of 5 stars">★★★☆☆</span><br>$300</p>
+          </a></div>
+        <div class="col-lg-4"><a class="text-reset text-decoration-none d-flex gap-3 align-items-center"
+            href="product.html?id=p4"><img src="images/sleeping-bag.jpg" class="thumb border" alt="Sleeping Bag">
+            <p class="mb-0">Sleeping Bag<br><span class="stars" aria-label="3 out of 5 stars">★★★☆☆</span><br>$300</p>
+          </a></div>
+      </div>
+    </section>
+    <section class="container">
+      <h2>Reviews</h2>
+      <article class="row my-4">
+        <div class="col-md-3"><i class="bi bi-person-circle fs-2"></i>
+          <h5>Sample Reviewer A</h5><time datetime="2026-08-14">2026-08-14</time><br><span class="stars"
+            aria-label="3 out of 5 stars">★★★☆☆</span>
+        </div>
+        <p class="col-md-9">Comfortable over a full day of walking.</p>
+      </article>
+      <article class="row my-4">
+        <div class="col-md-3"><i class="bi bi-person-circle fs-2"></i>
+          <h5>Sample Reviewer B</h5><time datetime="2026-07-02">2026-07-02</time><br><span class="stars"
+            aria-label="3 out of 5 stars">★★★☆☆</span>
+        </div>
+        <p class="col-md-9">Good pockets and a sturdy frame.</p>
+      </article>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="container text-center py-4" id="help">
+    <a class="mx-3 text-secondary" href="index.html">Home</a><a class="mx-3 text-secondary"
+      href="index.html#about">About</a><a class="mx-3 text-secondary" href="shop.html">Shop</a><a
+      class="mx-3 text-secondary" href="index.html#help">Help</a>
+    <p class="mt-3 mb-0"><i class="bi bi-c-circle-fill"></i> Aotearoa Adventure Gear</p>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

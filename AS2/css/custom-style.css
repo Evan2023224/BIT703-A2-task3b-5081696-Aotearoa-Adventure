@@ -1,0 +1,18 @@
+/* Custom styles. Colours are taken from the Aotearoa Adventure Gear logo. */
+@font-face{font-family:Lato;font-weight:300;src:url(fonts/lato-latin-300-normal.woff2)}
+@font-face{font-family:Lato;font-weight:400;src:url(fonts/lato-latin-400-normal.woff2)}
+@font-face{font-family:Lato;font-weight:700;src:url(fonts/lato-latin-700-normal.woff2)}
+:root{--pine:#2e4a4b;--lake:#4a7590;--mist:#f4f6f6}
+body{font-family:Lato,Arial,sans-serif;color:var(--pine)}
+h1,h2{font-weight:300}
+section{padding:3rem 0;border-bottom:1px solid #ddd}
+.logo{height:56px}
+.mist{background:var(--mist)}
+.btn-pine{background:var(--pine);color:#fff;border-radius:0;padding:.6rem 2rem}
+.btn-pine:hover,.btn-pine:focus{background:var(--lake);color:#fff}
+.stars{color:var(--lake)}
+.thumb{width:110px}
+.steps a{flex:1;text-align:center;padding:1rem;color:#777;text-decoration:none;border-bottom:2px solid #ddd}
+.steps a.active{color:var(--pine);border-color:var(--pine);font-weight:700}
+.float-nav{position:fixed;right:1rem;bottom:1rem;z-index:1000}
+.big{aspect-ratio:4/5;object-fit:contain;background:#e8eeef}

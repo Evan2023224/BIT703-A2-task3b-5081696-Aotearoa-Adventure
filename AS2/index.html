@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Aotearoa Adventure Gear</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/custom-style.css">
+</head>
+
+<body id="top">
+  <!-- Header and main navigation -->
+  <header class="border-bottom">
+    <nav class="navbar navbar-expand-md container">
+      <a class="navbar-brand" href="index.html"><img class="logo" src="images/logo.png"
+          alt="Aotearoa Adventure Gear"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <form class="d-flex me-auto" action="shop.html" role="search"><input class="form-control" type="search" name="q"
+            maxlength="60" placeholder="Search..." aria-label="Search"></form>
+        <ul class="navbar-nav ms-auto me-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#help">Help</a></li>
+        </ul>
+        <a class="btn btn-pine" href="cart.html"><i class="bi bi-cart-fill"></i> Your Cart</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="container text-center">
+      <h1>Gear up for Aotearoa's great outdoors</h1>
+      <hr class="w-25 mx-auto">
+      <div class="row justify-content-center g-3 my-3">
+        <div class="col-4 col-lg-2"><a href="product.html?id=p1" aria-label="Trail Backpack"><img
+              src="images/trail-backpack.jpg" class="img-fluid w-100 border" alt="Trail Backpack"></a></div>
+        <div class="col-4 col-lg-2"><a href="product.html?id=p2" aria-label="Alpine Tent"><img
+              src="images/alpine-tent.jpg" class="img-fluid w-100 border" alt="Alpine Tent"></a></div>
+        <div class="col-4 col-lg-2"><a href="product.html?id=p3" aria-label="Hiking Boots"><img
+              src="images/hiking-boots.jpg" class="img-fluid w-100 border" alt="Hiking Boots"></a></div>
+      </div><a class="btn btn-pine" href="shop.html">Shop Now</a>
+    </section>
+    <!-- Featured products carousel -->
+    <section class="container text-center">
+      <h2>Featured Products</h2>
+      <div id="featured" class="carousel carousel-dark slide px-5" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row justify-content-center">
+              <div class="col-12 col-md-6 text-center"><a href="product.html?id=p1"><img src="images/trail-backpack.jpg"
+                    class="img-fluid w-100 border" alt="Trail Backpack"></a>
+                <p><a class="text-reset text-decoration-none" href="product.html?id=p1">Trail Backpack</a><br>$300</p>
+              </div>
+              <div class="col-12 col-md-6 d-none d-md-block text-center"><a href="product.html?id=p2"><img
+                    src="images/alpine-tent.jpg" class="img-fluid w-100 border" alt="Alpine Tent"></a>
+                <p><a class="text-reset text-decoration-none" href="product.html?id=p2">Alpine Tent</a><br>$300</p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-12 col-md-6 text-center"><a href="product.html?id=p3"><img src="images/hiking-boots.jpg"
+                    class="img-fluid w-100 border" alt="Hiking Boots"></a>
+                <p><a class="text-reset text-decoration-none" href="product.html?id=p3">Hiking Boots</a><br>$300</p>
+              </div>
+              <div class="col-12 col-md-6 d-none d-md-block text-center"><a href="product.html?id=p4"><img
+                    src="images/sleeping-bag.jpg" class="img-fluid w-100 border" alt="Sleeping Bag"></a>
+                <p><a class="text-reset text-decoration-none" href="product.html?id=p4">Sleeping Bag</a><br>$300</p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-12 col-md-6 text-center"><a href="product.html?id=p5"><img src="images/camp-stove.jpg"
+                    class="img-fluid w-100 border" alt="Camp Stove"></a>
+                <p><a class="text-reset text-decoration-none" href="product.html?id=p5">Camp Stove</a><br>$300</p>
+              </div>
+              <div class="col-12 col-md-6 d-none d-md-block text-center"><a href="product.html?id=p6"><img
+                    src="images/rain-jacket.jpg" class="img-fluid w-100 border" alt="Rain Jacket"></a>
+                <p><a class="text-reset text-decoration-none" href="product.html?id=p6">Rain Jacket</a><br>$300</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev w-auto" type="button" data-bs-target="#featured" data-bs-slide="prev"
+          aria-label="Previous"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next w-auto" type="button" data-bs-target="#featured" data-bs-slide="next"
+          aria-label="Next"><span class="carousel-control-next-icon"></span></button>
+      </div>
+    </section>
+    <section class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <h2>Newsletter</h2>
+          <p>New gear and track-season offers, sent monthly.</p>
+        </div>
+        <div class="col-lg-6">
+          <form data-validate novalidate class="row g-2">
+            <div class="col-sm-8"><input type="email" class="form-control" data-rule="email" required maxlength="80"
+                placeholder="Email Address" aria-label="Email address">
+              <div class="invalid-feedback">Enter a valid email, e.g. name@example.co.nz</div>
+            </div>
+            <div class="col-sm-4"><button class="btn btn-light border w-100">Subscribe</button></div>
+            <p class="ok" role="status" data-text="Thanks for subscribing."></p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="container">
+      <div class="row g-4">
+        <div class="col-md-4"><a href="product.html?id=p1"><img src="images/trail-backpack.jpg" class="big w-100 border"
+              alt="Trail Backpack"></a>
+          <div class="d-flex justify-content-between">
+            <p><a class="text-reset text-decoration-none" href="product.html?id=p1">Trail Backpack</a><br>$300</p><span
+              class="stars" aria-label="3 out of 5 stars">★★★☆☆</span>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="row g-4">
+            <div class="col-6"><a href="product.html?id=p2"><img src="images/alpine-tent.jpg"
+                  class="img-fluid w-100 border" alt="Alpine Tent"></a>
+              <div class="d-flex justify-content-between">
+                <p><a class="text-reset text-decoration-none" href="product.html?id=p2">Alpine Tent</a><br>$300</p><span
+                  class="stars" aria-label="3 out of 5 stars">★★★☆☆</span>
+              </div>
+            </div>
+            <div class="col-6"><a href="product.html?id=p3"><img src="images/hiking-boots.jpg"
+                  class="img-fluid w-100 border" alt="Hiking Boots"></a>
+              <div class="d-flex justify-content-between">
+                <p><a class="text-reset text-decoration-none" href="product.html?id=p3">Hiking Boots</a><br>$300</p>
+                <span class="stars" aria-label="3 out of 5 stars">★★★☆☆</span>
+              </div>
+            </div>
+            <div class="col-6"><a href="product.html?id=p4"><img src="images/sleeping-bag.jpg"
+                  class="img-fluid w-100 border" alt="Sleeping Bag"></a>
+              <div class="d-flex justify-content-between">
+                <p><a class="text-reset text-decoration-none" href="product.html?id=p4">Sleeping Bag</a><br>$300</p>
+                <span class="stars" aria-label="3 out of 5 stars">★★★☆☆</span>
+              </div>
+            </div>
+            <div class="col-6"><a href="product.html?id=p5"><img src="images/camp-stove.jpg"
+                  class="img-fluid w-100 border" alt="Camp Stove"></a>
+              <div class="d-flex justify-content-between">
+                <p><a class="text-reset text-decoration-none" href="product.html?id=p5">Camp Stove</a><br>$300</p><span
+                  class="stars" aria-label="3 out of 5 stars">★★★☆☆</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container text-center" id="about">
+      <h2>About Our Shop</h2>
+      <p>Outdoor equipment for New Zealand trampers, campers and climbers.</p>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="container text-center py-4" id="help">
+    <div class="row text-start">
+      <div class="col-md-4"><img class="logo" src="images/logo.png" alt="logo">
+        <p>Auckland, New Zealand</p>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6>Main menu</h6><a class="d-block text-secondary" href="index.html">Home</a><a class="d-block text-secondary"
+          href="index.html#about">About</a><a class="d-block text-secondary" href="shop.html">Shop</a><a
+          class="d-block text-secondary" href="index.html#help">Help</a>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6>Company</h6><a class="d-block text-secondary" href="#">The Company</a><a class="d-block text-secondary"
+          href="#">Careers</a><a class="d-block text-secondary" href="#">Press</a>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6>Discover</h6><a class="d-block text-secondary" href="#">The Team</a><a class="d-block text-secondary"
+          href="#">Our History</a><a class="d-block text-secondary" href="#">Brand Motto</a>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6>Find us on</h6><a class="d-block text-secondary" href="#">Facebook</a><a class="d-block text-secondary"
+          href="#">Twitter</a><a class="d-block text-secondary" href="#">Instagram</a>
+      </div>
+    </div>
+    <p class="mt-3 mb-0"><i class="bi bi-c-circle-fill"></i> Aotearoa Adventure Gear</p>
+  </footer>
+  <a class="float-nav btn btn-pine d-none" href="#top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
